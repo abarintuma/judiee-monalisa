@@ -3,7 +3,6 @@ import { AnimatePresence, motion } from 'framer-motion'
 import PageTransition from '../components/PageTransition'
 import { NAME, NICKNAME, finaleMessage } from '../data/content'
 import { fireConfettiBurst, fireConfettiSide, fireFinaleFireworks } from '../utils/confetti'
-import celebratePortrait from '../assets/image1.png'
 import './Finale.css'
 
 const STAGE = {
@@ -150,7 +149,7 @@ function CelebrateStage() {
         transition={{ delay: 0.25, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       >
         <img
-          src={celebratePortrait}
+          src='/image1.png'
           alt={`${NAME} celebrating her birthday`}
           className="celebrate-portrait"
         />

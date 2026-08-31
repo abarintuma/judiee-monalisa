@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 import PageTransition from '../components/PageTransition'
 import { useCountdown } from '../hooks/useCountdown'
 import { NAME, NICKNAME, TAGLINE, heroWords, highlightLinks, BIRTH_MONTH, BIRTH_DAY } from '../data/content'
-import heroPortrait from '../assets/image2.png'
+const heroPortrait = '/image2.png'
 import './Landing.css'
 
 const ICONS = {
