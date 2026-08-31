@@ -98,13 +98,13 @@ export const messages = [
     id: 1,
     from: "Your Best Friend",
     emoji: "💌",
-    text: `Judiee, you are the kind of friend people write songs about. Thank you for every laugh, every late-night call, and every reminder that I'm never doing life alone. Happy Birthday, beautiful soul.`,
+    text: `Judiee, you are the kind of friend people write songs about. Thank you for every laugh, every late-night chat, and every reminder that I'm never doing life alone. Happy Birthday, beautiful soul.`,
   },
   {
     id: 2,
-    from: "Your Soul Sister",
+    from: "Your Soul Colleague",
     emoji: "🌹",
-    text: `Watching you grow into the woman you are today has been one of my life's greatest joys. Kind, radiant, magnetic — Monalisa really did name you right. I love you endlessly.`,
+    text: `Growing into a woman you are today has been one of the life's greatest joys. Kind, radiant, magnetic — Monalisa really did name you right. I love you endlessly.`,
   },
   {
     id: 3,
