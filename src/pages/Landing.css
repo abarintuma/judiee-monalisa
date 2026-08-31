@@ -1,0 +1,233 @@
+.landing {
+  padding: 28px 20px 140px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.hero-section {
+  position: relative;
+  text-align: center;
+  padding: 32px 8px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero-eyebrow {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 6px 16px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-title {
+  font-size: clamp(2.1rem, 7vw, 3.2rem);
+  line-height: 1.15;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-name {
+  font-size: clamp(2.6rem, 12vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-tagline {
+  max-width: 480px;
+  color: var(--text-soft);
+  font-size: 1.02rem;
+}
+
+.hero-word-swap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--plum);
+  height: 1.8em;
+}
+
+.hero-word-track {
+  position: relative;
+  display: inline-block;
+  min-width: 180px;
+  height: 1.6em;
+  text-align: left;
+}
+
+.hero-word {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(10px);
+  color: var(--pink-deep);
+  font-weight: 600;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.hero-word.is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.countdown {
+  margin-top: 18px;
+  padding: 18px 22px;
+  border-radius: 24px;
+  width: min(100%, 420px);
+}
+
+.countdown-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pink-deep);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.countdown-today {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--plum);
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  padding: 10px 4px;
+}
+
+.countdown-value {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--plum);
+}
+
+.countdown-unit-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-soft);
+}
+
+.hero-orbit {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.orbit-item {
+  position: absolute;
+  font-size: 1.8rem;
+  animation: orbit-float 7s ease-in-out infinite;
+  opacity: 0.85;
+}
+
+.orbit-1 { top: 4%; left: 6%; animation-delay: 0s; }
+.orbit-2 { top: 12%; right: 4%; animation-delay: 1.2s; }
+.orbit-3 { bottom: 18%; left: 2%; animation-delay: 2.4s; }
+.orbit-4 { bottom: 6%; right: 8%; animation-delay: 3.6s; }
+
+@keyframes orbit-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(12deg); }
+}
+
+.highlights-section {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.highlights-title {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  margin-bottom: 24px;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.highlight-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  text-decoration: none;
+  padding: 26px 22px;
+  border-radius: 22px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.highlight-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-strong);
+}
+
+.highlight-card:active {
+  transform: translateY(-2px) scale(0.98);
+}
+
+.highlight-icon {
+  font-size: 2rem;
+}
+
+.highlight-card h3 {
+  font-size: 1.15rem;
+}
+
+.highlight-card p {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.highlight-arrow {
+  margin-top: auto;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--pink-deep);
+}
+
+@media (min-width: 640px) {
+  .highlights-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .landing {
+    padding: 48px 40px 80px;
+  }
+}

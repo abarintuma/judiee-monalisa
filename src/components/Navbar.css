@@ -1,0 +1,114 @@
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  border-radius: 0 0 24px 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 1.4rem;
+  color: var(--plum);
+  font-weight: 600;
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--pink-deep), var(--gold-deep));
+  box-shadow: 0 0 0 4px rgba(255, 143, 177, 0.25);
+}
+
+.topnav {
+  display: flex;
+  gap: 6px;
+}
+
+.topnav-link {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  font-size: 0.92rem;
+  padding: 8px 16px;
+  border-radius: 999px;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.topnav-link:hover {
+  background: rgba(255, 143, 177, 0.14);
+  color: var(--pink-deep);
+  transform: translateY(-1px);
+}
+
+.topnav-link.is-active {
+  background: linear-gradient(135deg, var(--pink), var(--lavender-deep));
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.bottomnav {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 500;
+  display: flex;
+  gap: 4px;
+  padding: 8px;
+  border-radius: 26px;
+  width: min(94vw, 420px);
+}
+
+.bottomnav-link {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-decoration: none;
+  color: var(--text-soft);
+  padding: 8px 4px;
+  border-radius: 18px;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.bottomnav-icon {
+  font-size: 1.15rem;
+  transition: transform 0.3s ease;
+}
+
+.bottomnav-label {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.bottomnav-link.is-active {
+  color: var(--pink-deep);
+  background: rgba(255, 143, 177, 0.16);
+}
+
+.bottomnav-link.is-active .bottomnav-icon {
+  transform: translateY(-3px) scale(1.15);
+}
+
+.bottomnav-link:active {
+  transform: scale(0.94);
+}
+
+@media (min-width: 900px) {
+  .topbar {
+    display: flex;
+  }
+  .bottomnav {
+    display: none;
+  }
+}
