@@ -72,10 +72,12 @@ function GiftStage({ giftOpening, onOpen }) {
         onClick={onOpen}
         aria-label="Open your birthday gift"
       >
+        <span className="gift-bow">
+          <span className="gift-bow-center" />
+        </span>
         <span className="gift-lid" />
-        <span className="gift-base" />
-        <span className="gift-ribbon-v" />
         <span className="gift-ribbon-h" />
+        <span className="gift-base" />
         <span className="gift-glow" />
       </button>
       <p className="gift-hint">Tap the gift box</p>
@@ -105,16 +107,41 @@ function CakeStage({ candlesBlown, onBlow }) {
         <span className="candles">
           <span className={'candle' + (candlesBlown ? ' is-out' : '')}>
             <span className="flame" />
+            {candlesBlown && (
+              <span className="smoke">
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+              </span>
+            )}
           </span>
           <span className={'candle' + (candlesBlown ? ' is-out' : '')}>
             <span className="flame" />
+            {candlesBlown && (
+              <span className="smoke">
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+              </span>
+            )}
           </span>
           <span className={'candle' + (candlesBlown ? ' is-out' : '')}>
             <span className="flame" />
+            {candlesBlown && (
+              <span className="smoke">
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+                <span className="smoke-puff" />
+              </span>
+            )}
           </span>
         </span>
         <span className="cake-top" />
         <span className="cake-drip" />
+        <span className="cake-sprinkles" />
         <span className="cake-middle" />
         <span className="cake-bottom" />
         <span className="cake-plate" />
