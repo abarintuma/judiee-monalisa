@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import PageTransition from '../components/PageTransition'
 import { useCountdown } from '../hooks/useCountdown'
 import { NAME, NICKNAME, TAGLINE, heroWords, highlightLinks, BIRTH_MONTH, BIRTH_DAY } from '../data/content'
+import heroPortrait from '../assets/image2.png'
 import './Landing.css'
 
 const ICONS = {
@@ -35,6 +36,22 @@ function Landing() {
           >
             ✨ September&nbsp;1st Celebration ✨
           </motion.span>
+
+          <motion.div
+            className="hero-portrait-wrap"
+            initial={{ opacity: 0, scale: 0.85, y: -10 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ delay: 0.15, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <span className="hero-portrait-ring" aria-hidden="true" />
+            <img
+              src={heroPortrait}
+              alt={`${NAME} smiling`}
+              className="hero-portrait"
+            />
+            <span className="hero-portrait-sparkle hero-portrait-sparkle-1" aria-hidden="true">✨</span>
+            <span className="hero-portrait-sparkle hero-portrait-sparkle-2" aria-hidden="true">🌸</span>
+          </motion.div>
 
           <motion.h1
             className="hero-title"

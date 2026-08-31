@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import PageTransition from '../components/PageTransition'
 import { NAME, NICKNAME, finaleMessage } from '../data/content'
 import { fireConfettiBurst, fireConfettiSide, fireFinaleFireworks } from '../utils/confetti'
+import celebratePortrait from '../assets/image1.png'
 import './Finale.css'
 
 const STAGE = {
@@ -141,6 +142,21 @@ function CelebrateStage() {
       >
         🎉
       </motion.div>
+
+      <motion.div
+        className="celebrate-portrait-wrap"
+        initial={{ opacity: 0, scale: 0.85, y: 10 }}
+        animate={{ opacity: 1, scale: 1, y: 0 }}
+        transition={{ delay: 0.25, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <img
+          src={celebratePortrait}
+          alt={`${NAME} celebrating her birthday`}
+          className="celebrate-portrait"
+        />
+        <span className="celebrate-portrait-glow" aria-hidden="true" />
+      </motion.div>
+
       <h1 className="finale-title celebrate-title">
         Happy Birthday
         <span className="script gradient-text big-name">{NAME}</span>

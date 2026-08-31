@@ -4,6 +4,13 @@ import PageTransition from '../components/PageTransition'
 import { galleryItems, NICKNAME } from '../data/content'
 import './Gallery.css'
 
+const photoStrip = [
+  { id: 'p1', src: '/image.png', caption: 'Effortlessly elegant', rotate: -4 },
+  { id: 'p2', src: '/image1.png', caption: 'Dressed to celebrate', rotate: 3 },
+  { id: 'p3', src: '/image2.png', caption: 'That golden glow', rotate: -3 },
+  { id: 'p4', src: '/image3.png', caption: 'Simply Judiee', rotate: 4 },
+]
+
 function Gallery() {
   const [flipped, setFlipped] = useState(() => new Set())
 
@@ -26,6 +33,24 @@ function Gallery() {
           </h1>
           <p className="gallery-sub">Tap any card to flip it and reveal the memory ✨</p>
         </header>
+
+        <div className="photo-strip">
+          {photoStrip.map((photo, i) => (
+            <motion.figure
+              key={photo.id}
+              className="polaroid"
+              style={{ '--rotate': `${photo.rotate}deg` }}
+              initial={{ opacity: 0, y: 30, rotate: 0 }}
+              whileInView={{ opacity: 1, y: 0, rotate: photo.rotate }}
+              whileHover={{ rotate: 0, scale: 1.05, y: -6 }}
+              viewport={{ once: true, margin: '-30px' }}
+              transition={{ delay: i * 0.1, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            >
+              <img src={photo.src} alt={`${NICKNAME} — ${photo.caption}`} loading="lazy" />
+              <figcaption className="script">{photo.caption}</figcaption>
+            </motion.figure>
+          ))}
+        </div>
 
         <div className="gallery-grid">
           {galleryItems.map((item, i) => {
