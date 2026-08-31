@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
+import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/Navbar'
 import FloatingPetals from './components/FloatingPetals'
 import Landing from './pages/Landing'
@@ -30,6 +31,7 @@ function App() {
           <Route path="*" element={<Landing />} />
         </Routes>
       </AnimatePresence>
+      <Analytics />
     </div>
   )
 }
